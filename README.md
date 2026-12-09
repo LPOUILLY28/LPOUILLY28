@@ -1,4 +1,4 @@
-# Hi, I'm Léo
+# Hi, I'm Léo Pouilly
 
 I come from a mechanical background and I'm mostly interested in how machines move and make decisions on their own. I spend time building small projects to teach myself about Physical AI and Robot Learning, since that's where I want to end up.
 
